@@ -421,3 +421,6 @@ keys/
 idx2item.txt
 item2idx.txt
 user_item_len.txt
+
+# Claude Code settings
+.claude/
